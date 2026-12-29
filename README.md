@@ -39,12 +39,21 @@ after demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION
+<img width="1600" height="806" alt="image" src="https://github.com/user-attachments/assets/a0fd7bd7-798f-421a-ad5a-b32fddadf206" />
+
 
 
 # CALCULATION
+<img width="911" height="1600" alt="image" src="https://github.com/user-attachments/assets/97952153-a32d-4dd2-a40e-a88faf8b7528" />
+<img width="891" height="1600" alt="image" src="https://github.com/user-attachments/assets/5574df17-5989-44e8-8679-c223b7720343" />
+
 
 
 # MODEL GRAPH
+<img width="746" height="645" alt="image" src="https://github.com/user-attachments/assets/4f5020c4-d400-4656-a237-4e6dfce94974" />
+
 
 # RESULT
+<img width="1600" height="722" alt="image" src="https://github.com/user-attachments/assets/fd02ccec-b946-41e3-a947-15732be8caa8" />
+
 
